@@ -8,6 +8,7 @@
 			"Ebrahim",
 			"Ebraminio",
 			"FarsiNevis",
+			"LProfo",
 			"Ladsgroup",
 			"Reza1615"
 		]
@@ -37,7 +38,7 @@
 	"elaboration-label": "پیچیده",
 	"elaboration-description": "افزودن متن جدید؛ افزودن یک حقیقت یا متن معنی‌دار (بیشتر از به‌روزرسانی ساده)",
 	"verifiability-label": "تأییدپذیری",
-	"verifiability-description": "اضافه کردن منابع, ارجاع",
+	"verifiability-description": "افزودن منابع, ارجاع",
 	"disambiguation-label": "ابهام‌زدایی",
 	"disambiguation-description": "افزودن پیوند به یک صفحهٔ مشخص برای ابهام‌زدایی از صفحه",
 	"wikification-label": "ویکی‌سازی",
